@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Arsad Engineering - Manufacturing and civil engineering services in Baharabad, Malda, West Bengal.">
+  <title>Arsad Engineering | Official Business Website</title>
+  <style>
+    :root {
+      --navy: #14243b;
+      --blue: #174ea6;
+      --gold: #d8a947;
+      --ink: #1d2939;
+      --muted: #667085;
+      --bg: #f5f7fb;
+      --line: #e5eaf1;
+      --white: #fff;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: Arial, Helvetica, sans-serif; color: var(--ink); background: var(--white); line-height: 1.65; }
+    a { color: inherit; text-decoration: none; }
+    .container { width: min(1120px, 91%); margin: auto; }
+    header { background: var(--navy); color: white; position: sticky; top: 0; z-index: 10; box-shadow: 0 3px 15px #0b1a2d22; }
+    .nav { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { display: flex; align-items: center; gap: 12px; font-weight: 800; letter-spacing: .3px; font-size: 19px; }
+    .brand-mark { width: 42px; height: 42px; display: grid; place-items: center; border-radius: 10px; color: var(--navy); background: var(--gold); font-size: 20px; }
+    nav { display: flex; gap: 27px; font-size: 14px; color: #e7edf7; }
+    nav a:hover { color: var(--gold); }
+    .hero { background: linear-gradient(120deg, #14243b 0%, #1b467b 100%); color: white; padding: 94px 0 88px; position: relative; overflow: hidden; }
+    .hero:after { content: ""; position: absolute; width: 420px; height: 420px; border: 1px solid #ffffff20; border-radius: 50%; right: -100px; top: -160px; box-shadow: 0 0 0 45px #ffffff08, 0 0 0 90px #ffffff06; }
+    .eyebrow { color: var(--gold); text-transform: uppercase; letter-spacing: 2px; font-size: 12px; font-weight: 700; margin-bottom: 17px; }
+    h1 { font-size: clamp(38px, 6vw, 62px); line-height: 1.1; max-width: 720px; margin-bottom: 20px; }
+    .hero p { max-width: 650px; color: #dce6f3; font-size: 17px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 13px; margin-top: 30px; }
+    .btn { display: inline-block; padding: 12px 20px; border-radius: 6px; font-weight: 700; font-size: 14px; }
+    .btn-gold { background: var(--gold); color: #17263c; }
+    .btn-outline { border: 1px solid #ffffff80; color: white; }
+    section { padding: 76px 0; }
+    .section-head { max-width: 680px; margin-bottom: 34px; }
+    .section-head .eyebrow { color: var(--blue); margin-bottom: 9px; }
+    h2 { color: var(--navy); font-size: clamp(27px, 4vw, 36px); line-height: 1.2; margin-bottom: 12px; }
+    .section-head p { color: var(--muted); }
+    .about-grid { display: grid; grid-template-columns: 1.2fr .8fr; gap: 36px; align-items: start; }
+    .about-copy p { color: #536174; margin-bottom: 15px; }
+    .info-panel { background: var(--bg); border: 1px solid var(--line); padding: 26px; border-radius: 12px; }
+    .info-panel h3 { color: var(--navy); margin-bottom: 16px; font-size: 18px; }
+    .info-row { display: flex; justify-content: space-between; gap: 16px; padding: 11px 0; border-bottom: 1px solid var(--line); font-size: 14px; }
+    .info-row:last-child { border: 0; }
+    .info-row span:first-child { color: var(--muted); }
+    .info-row strong { text-align: right; color: var(--navy); overflow-wrap: anywhere; }
+    .services { background: var(--bg); }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .card { background: white; border: 1px solid var(--line); border-radius: 12px; padding: 25px; }
+    .card-icon { width: 45px; height: 45px; display: grid; place-items: center; border-radius: 10px; background: #eaf0fb; color: var(--blue); font-size: 22px; margin-bottom: 17px; }
+    .card h3 { color: var(--navy); font-size: 17px; margin-bottom: 8px; }
+    .card p { color: var(--muted); font-size: 14px; }
+    .registration { background: white; }
+    .registration-box { border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+    .registration-title { background: var(--navy); color: white; padding: 19px 24px; font-weight: 700; }
+    .registration-content { padding: 24px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 30px; }
+    .reg-item { padding: 13px 0; border-bottom: 1px solid var(--line); }
+    .reg-item small { display: block; color: var(--muted); margin-bottom: 4px; }
+    .reg-item strong { color: var(--navy); overflow-wrap: anywhere; }
+    .contact { background: var(--bg); }
+    .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .contact-card { background: white; border: 1px solid var(--line); border-radius: 12px; padding: 24px; }
+    .contact-card h3 { color: var(--navy); margin-bottom: 8px; }
+    .contact-card p { color: var(--muted); overflow-wrap: anywhere; }
+    .contact-card a { color: var(--blue); font-weight: 700; }
+    footer { background: #101d30; color: #d5deea; padding: 28px 0; font-size: 13px; }
+    .footer-inner { display: flex; justify-content: space-between; gap: 18px; flex-wrap: wrap; }
+    .disclaimer { color: #9eacc0; margin-top: 10px; max-width: 800px; font-size: 12px; }
+    @media (max-width: 760px) {
+      .nav { padding: 14px 0; align-items: flex-start; flex-direction: column; }
+      nav { gap: 15px; flex-wrap: wrap; }
+      .hero { padding: 70px 0; }
+      .about-grid, .cards, .contact-grid { grid-template-columns: 1fr; }
+      .registration-content { grid-template-columns: 1fr; }
+      section { padding: 58px 0; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#home"><span class="brand-mark">AE</span><span>ARSAD ENGINEERING</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#home">Home</a><a href="#about">About</a><a href="#services">Activities</a><a href="#registration">Registration</a><a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="eyebrow">Business Profile · West Bengal, India</div>
+        <h1>Arsad Engineering</h1>
+        <p>A registered micro enterprise based in Baharabad, Malda, West Bengal, engaged in manufacturing and civil-engineering-related activities.</p>
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="#about">Explore Our Business</a>
+          <a class="btn btn-outline" href="#contact">Contact Business</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">About the Enterprise</div>
+          <h2>Business Overview</h2>
+          <p>Basic business and registration information for Arsad Engineering.</p>
+        </div>
+        <div class="about-grid">
+          <div class="about-copy">
+            <p><strong>Arsad Engineering</strong> is listed as a Micro Enterprise under the Government of India's Udyam Registration system. The enterprise is located in Baharabad, Chanchal II, Malda district, West Bengal.</p>
+            <p>The activity shown on the provided Udyam certificate is Manufacturing. The listed NIC classification relates to civil engineering, including construction and maintenance of roads, streets, highways, bridges, tunnels and subways.</p>
+            <p>This website presents the business details supplied by the business owner. For formal verification, please refer to the original registration certificate and the relevant government records.</p>
+          </div>
+          <aside class="info-panel">
+            <h3>Business at a Glance</h3>
+            <div class="info-row"><span>Business Name</span><strong>Arsad Engineering</strong></div>
+            <div class="info-row"><span>Enterprise Type</span><strong>Micro</strong></div>
+            <div class="info-row"><span>Activity</span><strong>Manufacturing</strong></div>
+            <div class="info-row"><span>District</span><strong>Malda</strong></div>
+            <div class="info-row"><span>State</span><strong>West Bengal</strong></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Business Activity</div>
+          <h2>Manufacturing & Civil Engineering</h2>
+          <p>The following activity description is based on the NIC classification visible on the supplied certificate.</p>
+        </div>
+        <div class="cards">
+          <article class="card"><div class="card-icon">⌂</div><h3>Civil Engineering</h3><p>Business classification under NIC Division 42 – Civil Engineering.</p></article>
+          <article class="card"><div class="card-icon">▤</div><h3>Road Construction</h3><p>NIC 4210: Construction of roads and railways.</p></article>
+          <article class="card"><div class="card-icon">↗</div><h3>Infrastructure Maintenance</h3><p>NIC 42101: Construction and maintenance of motorways, streets, roads, highways, bridges, tunnels and subways.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="registration" id="registration">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Government Registration Details</div>
+          <h2>Udyam Registration Information</h2>
+          <p>Registration details transcribed from the certificate provided by the business owner.</p>
+        </div>
+        <div class="registration-box">
+          <div class="registration-title">Udyam Registration · Enterprise Record</div>
+          <div class="registration-content">
+            <div class="reg-item"><small>Udyam Registration Number</small><strong>UDYAM-WB-11-0113322</strong></div>
+            <div class="reg-item"><small>Name of Enterprise</small><strong>ARSAD ENGINEERING</strong></div>
+            <div class="reg-item"><small>Enterprise Classification</small><strong>Micro</strong></div>
+            <div class="reg-item"><small>Classification Year</small><strong>2026–27</strong></div>
+            <div class="reg-item"><small>Classification Date (as shown)</small><strong>15/12/2026</strong></div>
+            <div class="reg-item"><small>NIC 2 Digit</small><strong>42 – Civil Engineering</strong></div>
+            <div class="reg-item"><small>NIC 4 Digit</small><strong>4210 – Construction of roads and railways</strong></div>
+            <div class="reg-item"><small>NIC 5 Digit</small><strong>42101 – Construction and maintenance of roads and related infrastructure</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Get in Touch</div>
+          <h2>Contact Arsad Engineering</h2>
+          <p>For business-related enquiries, use the contact details below.</p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-card"><h3>Business Address</h3><p>Baharabad, Chanchal II<br>Malda, West Bengal – 732126<br>India</p></div>
+          <div class="contact-card"><h3>Phone</h3><p><a href="tel:+919564120817">+91 95641 20817</a></p></div>
+          <div class="contact-card"><h3>Email</h3><p><a href="mailto:arsadali2973@gmail.com">arsadali2973@gmail.com</a></p></div>
+          <div class="contact-card"><h3>Enterprise Name</h3><p>Arsad Engineering<br>Udyam No.: UDYAM-WB-11-0113322</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-inner"><strong>ARSAD ENGINEERING</strong><span>© <span id="year">2026</span> Arsad Engineering. All rights reserved.</span></div>
+      <p class="disclaimer">This is an independently maintained business information website. It is not affiliated with, endorsed by, or operated by the Government of India, Udyam Registration, Facebook, or Meta. Registration information should be checked against the original official certificate.</p>
+    </div>
+  </footer>
+</body>
+</html>
